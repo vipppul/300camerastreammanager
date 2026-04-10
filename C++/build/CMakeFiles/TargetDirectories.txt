@@ -1,0 +1,3 @@
+/mnt/c/Users/Asus/Desktop/300Camera project/C++/build/CMakeFiles/producer.dir
+/mnt/c/Users/Asus/Desktop/300Camera project/C++/build/CMakeFiles/edit_cache.dir
+/mnt/c/Users/Asus/Desktop/300Camera project/C++/build/CMakeFiles/rebuild_cache.dir

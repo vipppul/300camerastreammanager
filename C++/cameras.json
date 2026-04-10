@@ -1,0 +1,249 @@
+{
+    "shm_name": "/fire_detection_shm",
+    "num_camera_slots": 300,
+    "log_level": "info",
+    "stats_interval_sec": 10,
+    "heartbeat_interval_ms": 3000,
+    "default_source_fps": 0,
+    "default_target_fps": 3,
+    "default_reconnect_delay_ms": 2000,
+    "default_max_reconnect_ms": 60000,
+    "cameras": [
+        {
+            "camera_id": 0,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.102:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 1,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.103:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 2,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.108:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 3,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.106:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 4,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.101:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 5,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.107:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 6,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.90:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 7,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.105:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 8,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.76:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 9,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.86:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 10,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.96:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 11,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.87:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 12,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.83:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 13,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.91:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 14,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.85:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 15,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.82:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 16,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.93:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 17,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.18:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 18,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.84:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 19,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.94:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 20,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.80:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 21,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.79:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 22,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.98:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 23,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.99:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 24,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.77:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 25,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.88:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 26,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.89:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 27,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.30:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 28,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.109:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 29,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.29:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 30,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.129:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 31,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.112:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 32,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.116:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 33,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.115:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 34,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.114:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 35,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.111:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 36,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.7:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 37,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.113:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 38,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.20:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 39,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.10:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 40,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.26:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 41,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.25:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 42,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.110:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 43,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.22:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 44,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.28:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 45,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.117:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 46,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.5:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 47,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.9:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 48,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.16:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 49,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.19:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 50,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.35:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 51,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.21:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 52,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.15:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 53,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.2:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 54,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.27:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 55,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.4:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 56,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.130:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 57,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.17:554/Streaming/Channels/1"
+        },
+        {
+            "camera_id": 58,
+            "rtsp_url": "rtsp://admin:abcd1234@10.10.3.252:554/Streaming/Channels/1"
+        }
+    ]
+}

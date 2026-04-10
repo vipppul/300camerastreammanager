@@ -1,0 +1,37 @@
+cd project_folder
+
+mkdir build && cd build
+cmake ..
+make -j$(nproc)
+--------------------------------------------------------------
+verify GPU
+
+python3 -c "import torch; print(torch.cuda.is_available()); print(torch.cuda.get_device_name(0))"
+
+----------------------------------------------------------------
+export to engine
+
+python3 -c "
+from ultralytics import YOLO
+model = YOLO('Fire_weights.pt')
+model.export(
+    format='engine',
+    imgsz=640,
+    half=True,
+    batch=8,
+    dynamic=True,
+    device=0,
+    workspace=2,
+)
+"
+--------------------------------------------------------------
+
+./producer --config ../cameras.json --create-shm
+
+--------------------------------------------------------------
+python3 test_inference.py \
+    --engine Fire_weights.engine \
+    --shm /fire_detection_shm \
+    --cameras $(python3 -c "print(','.join(str(i) for i in range(59)))") \
+    --batch 8 \
+    --conf 0.35

@@ -1,0 +1,1 @@
+/usr/bin/c++ -O2 CMakeFiles/producer.dir/src/main.cpp.o CMakeFiles/producer.dir/src/camera_worker.cpp.o CMakeFiles/producer.dir/src/stream_reader.cpp.o CMakeFiles/producer.dir/src/shm_manager.cpp.o CMakeFiles/producer.dir/src/config.cpp.o -o producer  -lavformat -lavcodec -lavutil -lswscale -lpthread -lrt 
